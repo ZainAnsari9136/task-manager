@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Student Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">TaskFlow.</h2>
+
+            <nav>
+                <a href="index.html" class="active">Dashboard</a>
+                <a href="task.html">My Tasks</a>
+            </nav>
+
+            <p class="sidebar-footer">Stay focused. Keep growing.</p>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="dashboard">
+
+            <!-- Header -->
+            <header class="topbar">
+                <div>
+                    <h1>My Dashboard</h1>
+                    <p>Manage your tasks and stay productive.</p>
+                </div>
+
+                <div class="profile">
+                    <span>👨‍🎓</span>
+                    <p>Student</p>
+                </div>
+            </header>
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <h2>Welcome back! 👋</h2>
+                <p>Let's make today productive.</p>
+            </section>
+
+            <!-- Summary Cards -->
+            <section class="stats-container">
+
+                <div class="stat-card">
+                    <h3>Total Tasks</h3>
+                    <p id="totalTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed</h3>
+                    <p id="completedTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending</h3>
+                    <p id="pendingTasks">0</p>
+                </div>
+
+            </section>
+            <!-- Task Progress Section -->
+            <section class="progress-section">
+
+                <div class="progress-header">
+                    <div>
+                        <h2>Overall Progress</h2>
+                        <p>Keep going! Every task counts.</p>
+                    </div>
+
+                    <h2 id="progressPercentage">0%</h2>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <p id="progressMessage">
+                    Let's complete your first task!
+                </p>
+
+            </section>
+
+            <!-- Add Task -->
+            <section class="task-section">
+    <h2>Manage Your Tasks</h2>
+    <p>Organize your assignments and daily goals.</p>
+
+    <a href="task.html" class="dashboard-btn">
+        Go to My Tasks →
+    </a>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
